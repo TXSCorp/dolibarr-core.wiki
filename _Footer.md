@@ -1,1 +1,3 @@
-Copyright © TXS Corporate all rights reserved.
+<div align="center">
+Copyright © TXS Corp all rights reserved.
+</div>
